@@ -47,10 +47,10 @@ it is dependent on the variance.
 it is commonly used when defining outliers.
 '''
 Task 1 
-the typical median woud be most useful in estimating the typical income of an individual in the country.
-the mode would be most be useful in identifying the most recurring item ordered in the menu based of the orders of the past 6 months, if we want to find the "favourite" item on the menu.
-the mean would be most useful in estimating the budget of the typical amount in estimating the budget for electricity for the rest of the year  based of the "average" amount spent in the first six months.
-The mdian would be most useful in providing an estimate for the typical amount spent on healthcare  as the median represents the typical or middle value of the amount spent on healthcare.
+# For Income, the typical median woud be most useful in estimating the typical income of an individual in the country.
+# for recurring item ordered, the mode would be most be useful in identifying the most recurring item ordered in the menu based of the orders of the past 6 months, if we want to find the "favourite" item on the menu.
+# for electricity average, the mean would be most useful in estimating the budget of the typical amount in estimating the budget for electricity for the rest of the year  based of the "average" amount spent in the first six months.
+# for Healthcome, The mdian would be most useful in providing an estimate for the typical amount spent on healthcare  as the median represents the typical or middle value of the amount spent on healthcare.
 
 part 2 
 the variance will be used as it would show the variability of the data with respect to the mean value.
